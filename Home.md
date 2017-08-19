@@ -1,5 +1,5 @@
 ## MIM - CNE Identifier
-This example demonstrates how to identify CNEs between the **Human (hg38)** genome and **Chicken (galGal4)** genome.
+This example demonstrates how to identify Conserved Non-coding Elements (CNEs) between the **Human (hg38)** genome and **Chicken (galGal4)** genome.
 
 ```
  Usage: MIM <options>
