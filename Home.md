@@ -45,13 +45,13 @@ This example demonstrates how to identify CNEs between the **Human (hg38)** geno
 5. Create gene file **hg38_genes** for hg38. Follow [instructions](http://www.ensembl.org/info/data/biomart/biomart_r_package.html) in biomaRt, Bioconductor R package to retrieve genic coordinates for **GRCh38(hg38)**. File with column names should have the following format:
 
     ```
-    gene_name	    chromosome_name    start_position    end_position    status
-    WI2-2998D17.2	    1    223741977    223742862    KNOWN
-    AC020910.2    19    35166998    35168486    KNOWN
-    SNRPEP10	1	223831811	223832085	KNOWN
-    CTC-523E23.1	19	35302738	35305249	NOVEL
-    PHBP11	1	224044281	224045089	KNOWN
-    AC008555.1	19	35331917	35332118	NOVEL
+    gene_name	chromosome_name	start_position	end_position	status
+WI2-2998D17.2	1	223741977	223742862	KNOWN
+AC020910.2	19	35166998	35168486	KNOWN
+SNRPEP10	1	223831811	223832085	KNOWN
+CTC-523E23.1	19	35302738	35305249	NOVEL
+PHBP11	1	224044281	224045089	KNOWN
+
     ```
 
 
