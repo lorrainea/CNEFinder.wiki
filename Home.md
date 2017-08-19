@@ -83,7 +83,7 @@ seqlevelsStyle(exonsRanges) <- "UCSC"
 8. **Compile** mim using command _make -f Makefile_ for **Linux OS** and _make -f Makefile_M_ for **Mac OS**.
 
 ### Run mim
-9. Identify CNEs of **length 150** and **95% similarity threshold** within **gene zeb2** using the command:
+9. Identify CNEs of **length 150** and **95% similarity threshold** within the **ZEB2 cluster** using the command:
 
 _./mim -r hg38.fa  -q galGal.fa -e hg38_exons -f galGal4_exons -g hg38_genes -n zeb2 -j galGal4_genes -m zeb2 -k 0.95 -l 150 -o output_
 
