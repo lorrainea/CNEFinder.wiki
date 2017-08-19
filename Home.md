@@ -42,7 +42,7 @@ This example demonstrates how to identify CNEs between the **Human (hg38)** geno
 3. Create exon file **hg38_exons** for hg38. 
 
 4. Create exon file **galGal4_exons** for galGal4.
-5. Create gene file **hg38_genes** for hg38. Follow instructions in biomaRt, Bioconductor R package [Click here](http://www.ensembl.org/info/data/biomart/biomart_r_package.html)
+5. Create gene file **hg38_genes** for hg38. Follow instructions in biomaRt, Bioconductor R package [Click here](http://www.ensembl.org/info/data/biomart/biomart_r_package.html)to retrieve genic coordinates for **GRCh38**
 
 
 6. Create gene file **galGal4_genes** for galGal4.
