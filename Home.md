@@ -39,7 +39,7 @@ This example demonstrates how to identify CNEs between the **Human (hg38)** geno
 ### Obtain Data Files
 1. [Click here](http://hgdownload.cse.ucsc.edu/goldenPath/hg38/bigZips/hg38.fa.gz) to download **hg38 chromosomes**.
 2. [Click here](http://hgdownload.cse.ucsc.edu/goldenPath/galGal4/bigZips/galGal4.fa.gz) to download **galGal4 chromosomes**.
-3. Create exon file **hg38_exons** for hg38.
+3. Create exon file **hg38_exons** for hg38. Follow instructions in biomaRt, Bioconductor R package [Click here](http://www.ensembl.org/info/data/biomart/biomart_r_package.html)
 4. Create exon file **galGal4_exons** for galGal4.
 5. Create gene file **hg38_genes** for hg38.
 6. Create gene file **galGal4_genes** for galGal4.
