@@ -39,7 +39,13 @@ This example demonstrates how to identify CNEs between the **Human (hg38)** geno
 ### Obtain Data Files
 1. [Click here](http://hgdownload.cse.ucsc.edu/goldenPath/hg38/bigZips/hg38.fa.gz) to download **hg38 chromosomes**.
 2. [Click here](http://hgdownload.cse.ucsc.edu/goldenPath/galGal4/bigZips/galGal4.fa.gz) to download **galGal4 chromosomes**.
-3. Create exon file **hg38_exons** for hg38. 
+3. Create exon file **hg38_exons** for hg38. Exonic coordinates can be retrieved using R/bioconductor:
+
+```
+library(TxDb.Hsapiens.UCSC.hg38.knownGene)
+exonsRanges <- exons(TxDb.Hsapiens.UCSC.hg38.knownGene)
+```
+ 
 4. Create exon file **galGal4_exons** for galGal4.
 5. Create gene file **hg38_genes** for hg38. Follow [instructions](http://www.ensembl.org/info/data/biomart/biomart_r_package.html) in biomaRt, Bioconductor R package to retrieve genic coordinates for **GRCh38(hg38)**. Column names should comply with the following format:
 
@@ -53,7 +59,7 @@ This example demonstrates how to identify CNEs between the **Human (hg38)** geno
 
     ```
 
-6. Create gene file **galGal4_genes** for galGal4. Same as above but select **ggallus_gene_ensembl** as an ensembl dataset
+6. Create gene file **galGal4_genes** for galGal4. Same as above but select **ggallus_gene_ensembl** as an ensembl dataset.
 
 ### Install and Compile mim
 7. **Install** mim using command _./pre-install.sh_
