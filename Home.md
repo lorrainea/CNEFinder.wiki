@@ -80,10 +80,12 @@ seqlevelsStyle(exonsRanges) <- "UCSC"
 
 ### Install and Compile mim
 7. **Install** mim using command _./pre-install.sh_
-8. **Compile** mim using command _make -f Makefile_ for **Linux OS** and _make -f Makefile_M_ for **Mac OS**. The standard gcc available on OS X through XCode and Clang doesn't support OpenMP. To install the Homebrew version of gcc with OpenMP support you need to install it with
+8. **Compile** mim using command _make -f Makefile_ for **Linux OS**. The standard gcc available on OS X through XCode and Clang doesn't support OpenMP. To install the Homebrew version of gcc with OpenMP support you need to install it with
 ```
 brew install gcc --without-multilib
 ```
+Then run _make -f Makefile_M_ for **Mac OS**.
+
 ### Run mim
 9. Identify CNEs of **length 150** and **95% similarity threshold** within the **ZEB2 cluster** using the command:
 
