@@ -89,10 +89,14 @@ Then run _make -f Makefile_M_ for **Mac OS**.
 ### Run mim
 9. Identify CNEs of **length 150** and **95% similarity threshold** within the **ZEB2 cluster** using the command:
 
-_./mim -r hg38.fa  -q galGal.fa -e hg38_exons -f galGal4_exons -g hg38_genes -n zeb2 -j galGal4_genes -m zeb2 -k 0.95 -l 150 -o output_
+```
+./mim -r hg38.fa  -q galGal.fa -e hg38_exons -f galGal4_exons -g hg38_genes -n zeb2 -j galGal4_genes -m zeb2 -k 0.95 -l 150 -o output
+```
 
 **OR**
 
 10. Identify CNEs of **length 150** and **95% similarity threshold** between positions **144121063 – 146282147** of **chromosome 2** for hg38 and **31812269 – 33916777** of **chromosome 7** for galGal4 , using the command:
 
-_./mim  -r hg38.fa  -q galGal4.fa  -e hg38_exons  -f galGal4_exons -y 2 -z 7  -a 144121063 -b 146282147 -c 31812269 -d 33916777 -k 0.95 -l 150 -o output_
+```
+./mim  -r hg38.fa  -q galGal4.fa  -e hg38_exons  -f galGal4_exons -y 2 -z 7  -a 144121063 -b 146282147 -c 31812269 -d 33916777 -k 0.95 -l 150 -o output
+```
