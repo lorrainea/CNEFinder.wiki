@@ -1,15 +1,15 @@
-## MIM - CNE Identifier
+## CNEFinder - CNE Identifier
 This example demonstrates how to identify Conserved Non-coding Elements (CNEs) between the **Human (hg38)** genome and **Chicken (galGal4)** genome. For a description of what CNEs are, see [Harmston et al. 2013](http://rstb.royalsocietypublishing.org/content/368/1632/20130021.long), [Polychronopoulos et al. 2014](http://journals.plos.org/plosone/article/metrics?id=10.1371/journal.pone.0095437) 
 
 ```
- Usage: MIM <options>
+ Usage: CNEFinder <options>
  Standard (Mandatory):
   -r, --ref-genome-file		<str>		FASTA reference genome filename.
   -q, --query-genome-file	<str>		FASTA query genome filename.
   -e, --exons-ref-file		<str>		GTF/GFF exon coordinates for reference genome filename.
   -f, --exons-query-file	<str>		GTF/GFF exon coordinates for query genome filename.
   -l, --min-seq-length		<int>		Minimum length of CNE.
-  -k, --sim-threshold		<dbl>		Threshold of similarity between sequences.
+  -t, --sim-threshold		<dbl>		Threshold of similarity between sequences.
   -o, --output-file		<str>		Output filename with CNEs identified in BED format.
 
   Either 1. or 2.
@@ -28,6 +28,7 @@ This example demonstrates how to identify Conserved Non-coding Elements (CNEs) b
     -d, --query-end		<int>		End CNE search at this position of query sequence.
 
  Optional:
+  -s, --ext-threshold		<dbl>		Threshold to further extend similarity threshold by. Default:0.05.
   -p, --repeat-regions		<int>		Choose 1 to filter repetitive regions of genomes or 0 otherwise. Default:1.	
   -v, --rev-complement		<int>		Choose 1 to compute CNEs for reverse complement or 0 otherwise. Default:0.
   -x, --remove-overlaps		<int>		Choose 1 to remove overlapping CNEs or 0 otherwise. Default:1.
