@@ -79,19 +79,19 @@ seqlevelsStyle(exonsRanges) <- "UCSC"
 
 6. Create gene file **galGal4_genes** for galGal4. Same as above but select **ggallus_gene_ensembl** as an ensembl dataset.
 
-### Install and Compile mim
-7. **Install** mim using command _./pre-install.sh_
-8. **Compile** mim using command _make -f Makefile_ for **Linux OS**. The standard gcc available on OS X through XCode and Clang doesn't support OpenMP. To install the Homebrew version of gcc with OpenMP support you need to install it with
+### Install and Compile CNEFinder
+7. **Install** CNEFinder using command _./pre-install.sh_
+8. **Compile** CNEfinder using command _make -f Makefile_ for **Linux OS**. The standard gcc available on OS X through XCode and Clang doesn't support OpenMP. To install the Homebrew version of gcc with OpenMP support you need to install it with
 ```
 brew install gcc --without-multilib
 ```
 Then run _make -f Makefile_M_ for **Mac OS**.
 
-### Run mim
+### Run CNEFinder
 9. Identify CNEs of **length 150** and **95% similarity threshold** within the **ZEB2 cluster** using the command:
 
 ```
-./mim -r hg38.fa  -q galGal.fa -e hg38_exons -f galGal4_exons -g hg38_genes -n zeb2 -j galGal4_genes -m zeb2 -k 0.95 -l 150 -o output
+./cnef -r hg38.fa  -q galGal.fa -e hg38_exons -f galGal4_exons -g hg38_genes -n zeb2 -j galGal4_genes -m zeb2 -t 0.95 -l 150 -o output
 ```
 
 **OR**
@@ -99,5 +99,5 @@ Then run _make -f Makefile_M_ for **Mac OS**.
 10. Identify CNEs of **length 150** and **95% similarity threshold** between positions **144121063 – 146282147** of **chromosome 2** for hg38 and **31812269 – 33916777** of **chromosome 7** for galGal4 , using the command:
 
 ```
-./mim  -r hg38.fa  -q galGal4.fa  -e hg38_exons  -f galGal4_exons -y 2 -z 7  -a 144121063 -b 146282147 -c 31812269 -d 33916777 -k 0.95 -l 150 -o output
+./cnef  -r hg38.fa  -q galGal4.fa  -e hg38_exons  -f galGal4_exons -y 2 -z 7  -a 144121063 -b 146282147 -c 31812269 -d 33916777 -t 0.95 -l 150 -o output
 ```
