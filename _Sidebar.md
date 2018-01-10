@@ -6,4 +6,4 @@
 
 **[3. Running CNEFinder](https://github.com/lorrainea/CNEFinder/wiki/Running-CNEFinder)**
 
-**[4. Output](https://github.com/lorrainea/CNEFinder/wiki/Output)
+**[4. Output](https://github.com/lorrainea/CNEFinder/wiki/Output)**
