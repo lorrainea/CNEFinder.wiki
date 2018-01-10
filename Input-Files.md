@@ -17,7 +17,7 @@ Certain input files are required to run _CNEFinder_. These include:
 
 1. [Click here](http://hgdownload.cse.ucsc.edu/goldenPath/hg38/bigZips/hg38.fa.gz) to download **hg38 chromosomes**.
 2. [Click here](http://hgdownload.cse.ucsc.edu/goldenPath/galGal4/bigZips/galGal4.fa.gz) to download **galGal4 chromosomes**.
-3. Create exon file **[hg38 exons](https://github.com/lorrainea/CNEFinder/blob/master/Experiments/Files/hg38_exons)** for hg38. Exonic coordinates for hg38 can be retrieved using R/bioconductor:
+3. Create exon file **[hg38_exons](https://github.com/lorrainea/CNEFinder/blob/master/Experiments/Files/hg38_exons)** for hg38. Exonic coordinates for hg38 can be retrieved using R/bioconductor:
 
 ```
 require(TxDb.Hsapiens.UCSC.hg38.knownGene)
