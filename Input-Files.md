@@ -3,13 +3,13 @@ Certain input files are required to run _CNEFinder_. These include:
 **Mandatory**
 1. Reference genome (FASTA File)
 2. Query genome (FASTA File)
-3. Exon coordinates for reference genome (BED File)
-4. Exon coordinates for query genome (BED File)
+3. Exon coordinates for reference genome (GTF/GFF File)
+4. Exon coordinates for query genome (GTF/GFF File)
 
 **The following files are only required if CNEs are to be identified using gene coordinates instead of coordinates input by the user**
 
-5. Gene coordinates for reference genome (BED File)
-6. Gene coordinates for query genome (BED File)
+5. Gene coordinates for reference genome (GTF/GFF File)
+6. Gene coordinates for query genome (GTF/GFF File)
 
 ***
 
