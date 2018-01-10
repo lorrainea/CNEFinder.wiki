@@ -1,4 +1,4 @@
-**Install** CNEFinder using command 
+**Install**
 ```
 ./pre-install.sh
 ```
