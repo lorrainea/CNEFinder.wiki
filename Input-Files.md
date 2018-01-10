@@ -17,14 +17,14 @@ Certain input files are required to run _CNEFinder_. These include:
 
 1. [Click here](http://hgdownload.cse.ucsc.edu/goldenPath/hg38/bigZips/hg38.fa.gz) to download **hg38 chromosomes**.
 2. [Click here](http://hgdownload.cse.ucsc.edu/goldenPath/galGal4/bigZips/galGal4.fa.gz) to download **galGal4 chromosomes**.
-3. Create exon file **[hg38_exons](https://github.com/lorrainea/CNEFinder/blob/master/Experiments/Files/hg38_exons)** for hg38. Exonic coordinates for hg38 can be retrieved using R/bioconductor:
+3. Create exon file [hg38_exons](https://github.com/lorrainea/CNEFinder/blob/master/Experiments/Files/hg38_exons) for hg38. Exonic coordinates for hg38 can be retrieved using R/bioconductor:
 
 ```
 require(TxDb.Hsapiens.UCSC.hg38.knownGene)
 exonsRanges <- exons(TxDb.Hsapiens.UCSC.hg38.knownGene)
 ```
 
-4. Create exon file **[galGal4_exons](https://github.com/lorrainea/CNEFinder/blob/master/Experiments/Files/galGal4_exons)** for galGal4. Exonic coordinates for galGal4 can be retrieved using biomaRt, Bioconductor R package:
+4. Create exon file [galGal4_exons](https://github.com/lorrainea/CNEFinder/blob/master/Experiments/Files/galGal4_exons) for galGal4. Exonic coordinates for galGal4 can be retrieved using biomaRt, Bioconductor R package:
 
 ```
 require(biomaRt)
@@ -42,7 +42,7 @@ strand=ifelse(exons$strand==1L, "+", "-")
 seqlevelsStyle(exonsRanges) <- "UCSC"
 ```
 
-5. Create gene file **[hg38_genes](https://github.com/lorrainea/CNEFinder/blob/master/Experiments/Files/hg38_genes)** for hg38. Follow [instructions](http://www.ensembl.org/info/data/biomart/biomart_r_package.html) in biomaRt, Bioconductor R package to retrieve genic coordinates for **GRCh38(hg38)**. Column names should comply with the following format:
+5. Create gene file [hg38_genes](https://github.com/lorrainea/CNEFinder/blob/master/Experiments/Files/hg38_genes) for hg38. Follow [instructions](http://www.ensembl.org/info/data/biomart/biomart_r_package.html) in biomaRt, Bioconductor R package to retrieve genic coordinates for **GRCh38(hg38)**. Column names should comply with the following format:
 
     ```
     gene_name	chromosome_name	start_position	end_position	status
@@ -54,5 +54,5 @@ seqlevelsStyle(exonsRanges) <- "UCSC"
 
     ```
 
-6. Create gene file **[galGal4_genes](https://github.com/lorrainea/CNEFinder/blob/master/Experiments/Files/galGal4_genes)** for galGal4. Same as above but select **ggallus_gene_ensembl** as an ensembl dataset.
+6. Create gene file [galGal4_genes](https://github.com/lorrainea/CNEFinder/blob/master/Experiments/Files/galGal4_genes) for galGal4. Same as above but select **ggallus_gene_ensembl** as an ensembl dataset.
 
