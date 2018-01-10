@@ -11,11 +11,8 @@ chr2		144366401	144366561	chr7		32459304	32459464
 
 ```
 The first column shows the chromosome name in the reference genome.
-
 The second and third columns show the start and end of the CNE in the specified chromosome of the reference genome.
-
 The fourth column shows the chromosome name in the query genome.
-
 The fifth and sixth columns show the start and end of the CNE in the specified chromosome of the query genome.
 
 The above example is the truncated output of the following command
