@@ -8,8 +8,8 @@ Certain input files are required to run _CNEFinder_. These include:
 
 **The following files are only required if CNEs are to be identified using gene coordinates instead of coordinates input by the user**
 
-5. Reference genes (BED File)
-6. Query fenes (BED File)
+5. Gene coordinates for reference genome (BED File)
+6. Gene coordinates for query genome (BED File)
 
 ***
 
@@ -58,4 +58,5 @@ You can find the [galGal4 exons here](https://github.com/lorrainea/CNEFinder/blo
 You can find the [hg38 genes here](https://github.com/lorrainea/CNEFinder/blob/master/Experiments/Files/hg38_genes)
 
 6. Create gene file **galGal4_genes** for galGal4. Same as above but select **ggallus_gene_ensembl** as an ensembl dataset.
+
 You can find the [galGal4 genes here](https://github.com/lorrainea/CNEFinder/blob/master/Experiments/Files/galGal4_genes)
