@@ -52,3 +52,19 @@ Identify CNEs of **length 150** and **95% similarity threshold** between positio
 
 ```
 ./cnef  -r hg38.fa  -q galGal4.fa  -e hg38_exons  -f galGal4_exons -y 2 -z 7  -a 144121063 -b 146282147 -c 31812269 -d 33916777 -t 0.95 -l 150 -o output
+```
+
+To identify CNEs in entire chromosomes set parameters -a, -b to 0 to search the entire specified chromosome of the reference genome. 
+To identify CNEs in entire chromosomes set parameters -c, -d to 0 to search the entire specified chromosome of the query genome.
+
+To dentify CNEs of **length 150** and **95% similarity threshold** within **chromosome 2** for hg38 and **chromosome 7** for galGal4 , use the command:
+```
+./cnef  -r hg38.fa  -q galGal4.fa  -e hg38_exons  -f galGal4_exons -y 2 -z 7  -a 0 -b 0 -c 0 -d 0 -t 0.95 -l 150 -o output
+```
+
+To identify CNEs of **length 150** and **95% similarity threshold** within **chromosome 2** for hg38 and **31812269 – 33916777** of **chromosome 7** for galGal4, use the command:
+```
+./cnef  -r hg38.fa  -q galGal4.fa  -e hg38_exons  -f galGal4_exons -y 2 -z 7  -a 0 -b 0 -c 31812269 -d 33916777 -t 0.95 -l 150 -o output
+```
+
+
