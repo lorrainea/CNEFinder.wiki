@@ -45,6 +45,7 @@ Identify CNEs of **length 150** and **95% similarity threshold** within the **ZE
 ```
 ./cnef -r hg38.fa  -q galGal.fa -e hg38_exons -f galGal4_exons -g hg38_genes -n zeb2 -j galGal4_genes -m zeb2 -t 0.95 -l 150 -o output
 ```
+When searching for CNEs using the gene name, CNEFinder searches around the gene, specifically 0.5% of the chromosome length to the left and right of the gene coordinates.
 
 **OR**
 
