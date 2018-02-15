@@ -3,6 +3,9 @@ Certain input files are required to run _CNEFinder_. These include:
 **Mandatory**
 1. Reference genome (FASTA File)
 2. Query genome (FASTA File)
+
+**Repetitive regions must be annotated in the input FASTA files with either 'N' or lowercase letters.**
+
 3. Exon coordinates for reference genome (GTF/GFF File)
 4. Exon coordinates for query genome (GTF/GFF File)
 
