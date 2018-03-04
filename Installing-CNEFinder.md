@@ -6,9 +6,13 @@ First you need to git clone the repo:
 git clone https://github.com/lorrainea/CNEFinder.git
 ```
 
+Then, cd to the directory and run:
+
 ```
 ./pre-install.sh
 ```
+
+which installs required libraries
 
 **Compile** for **Linux OS**
 ```
