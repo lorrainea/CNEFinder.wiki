@@ -1,4 +1,11 @@
 **Install**
+
+First you need to git clone the repo:
+
+```
+git clone https://github.com/lorrainea/CNEFinder.git
+```
+
 ```
 ./pre-install.sh
 ```
