@@ -31,3 +31,5 @@ Then run
 ```
 make -f Makefile_M
 ```
+
+The above has been tested on Mac and works with gcc-7.3.0.high_sierra.bottle.1.tar.gz installed
