@@ -39,33 +39,34 @@
 CNEFinder will identify CNEs within the specified chromosomes of both genomes, between a pair of index positions input by the user or identified through the gene files. The tool works by identifying CNEs of length at least l, with a minimum similarity threshold of size t (which can be extended further depending on the extension threshold s). A maximum CNE length u can be specified.
 
 
-### Running CNEFinder using Gene name
-Identify CNEs of **length 150** and **95% similarity threshold** within the **ZEB2 cluster** (identified from the hg38_genes and galGal4_genes files) using the command:
+**Running CNEFinder using Gene name**
+
+Identify CNEs of length 150 and 95% similarity threshold within the ZEB2 cluster (identified from the hg38_genes and galGal4_genes files) using the command:
 
 ```
 ./cnef -r hg38.fa  -q galGal4.fa -e hg38_exons -f galGal4_exons -g hg38_genes -n zeb2 -j galGal4_genes -m zeb2 -t 0.95 -l 150 -o output
 ```
 When searching for CNEs using the gene name, CNEFinder searches around the gene, specifically 0.5% of the chromosome length to the left and right of the gene coordinates.
 
-### Running CNEFinder using index positions
+**Running CNEFinder using index positions**
 
-Identify CNEs of **length 150** and **95% similarity threshold** between positions **144121063 – 146282147** of **chromosome 2** for hg38 and **31812269 – 33916777** of **chromosome 7** for galGal4 , using the command:
+Identify CNEs of length 150 and 95% similarity threshold between positions 144121063 – 146282147 of chromosome 2 for hg38 and 31812269 – 33916777 of chromosome 7 for galGal4 , using the command:
 
 ```
 ./cnef  -r hg38.fa  -q galGal4.fa  -e hg38_exons  -f galGal4_exons -y 2 -z 7  -a 144121063 -b 146282147 -c 31812269 -d 33916777 -t 0.95 -l 150 -o output
 ```
 
-### Running CNEFinder for entire chromosomes
+**Running CNEFinder for entire chromosomes**
 
 Set parameters -a and -b to 0 to search the entire specified chromosome of the reference genome. 
 Set parameters -c and -d to 0 to search the entire specified chromosome of the query genome.
 
-To dentify CNEs of **length 150** and **95% similarity threshold** within **chromosome 2** for hg38 and **chromosome 7** for galGal4 , use the command:
+To identify CNEs of length 150 and 95% similarity threshold within chromosome 2 for hg38 and chromosome 7 for galGal4, use the command:
 ```
 ./cnef  -r hg38.fa  -q galGal4.fa  -e hg38_exons  -f galGal4_exons -y 2 -z 7  -a 0 -b 0 -c 0 -d 0 -t 0.95 -l 150 -o output
 ```
 
-To identify CNEs of **length 150** and **95% similarity threshold** within **chromosome 2** for hg38 and **31812269 – 33916777** of **chromosome 7** for galGal4, use the command:
+To identify CNEs of length _150_ and _95%_ similarity threshold within chromosome 2 for hg38 and 31812269 – 33916777 of chromosome 7 for galGal4, use the command:
 ```
 ./cnef  -r hg38.fa  -q galGal4.fa  -e hg38_exons  -f galGal4_exons -y 2 -z 7  -a 0 -b 0 -c 31812269 -d 33916777 -t 0.95 -l 150 -o output
 ```
