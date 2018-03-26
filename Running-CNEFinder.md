@@ -51,7 +51,7 @@ Step 3 of the algorithm extends the merged matches to identify CNEs of minimum l
 ```
 -Q, --mem-length: The user can set the desired value for the minimum value of the maximal exact matches to be identified for step 1.
 
--M --merged-length: The user can set the minimum required length (in terms of -l) of the merged matches to then be further extended. If the merged matches are > -M then they are extended.
+-M --merged-length: The user can set the minimum required length (in terms of -l) of the merged matches to then be extended. If the merged matches are >= -M then they are extended.
 
 -s --ext-threshold: The user can set a value for further extending the CNEs (step 3) to identify if longer CNEs with threshold -t can be identified.
 ```
