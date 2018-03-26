@@ -40,6 +40,21 @@
 
 CNEFinder will identify CNEs within the specified chromosomes of both genomes, between a pair of index positions input by the user or identified through the gene files. The tool works by identifying CNEs of length at least l, with a minimum similarity threshold of size t (which can be extended further depending on the extension threshold s). A maximum CNE length u can be specified.
 
+**Optional Parameters**
+
+Step 1 of the algorithm identifies maximal exact matches between the reference and query sequences.
+
+Step 2 of the algorithm merges the maximal exact matches into a chain of matches.
+
+Step 3 of the algorithm extends the merged matches to identify CNEs of minimum length -l, maximum length -u and similarity threshold -t.
+
+```
+-Q, --mem-length: The user can set the desired value for the minimum value of the maximal exact matches to be identified for step 1.
+
+-M --merged-length: The user can set the minimum required length (in terms of -l) of the merged matches to then be further extended. If the merged matches are > -M then they are extended.
+
+-s --ext-threshold: The user can set a value for further extending the CNEs (step 3) to identify if longer CNEs with threshold -t can be identified.
+```
 
 **Running CNEFinder using Gene name**
 
