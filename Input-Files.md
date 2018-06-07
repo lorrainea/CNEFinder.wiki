@@ -56,6 +56,7 @@ seqlevelsStyle(exonsRanges) <- "UCSC"
     PHBP11	1	224044281	224045089	KNOWN
 
     ```
+NOTE: The gene name must be in the first column of the gene files.
 
 6. Create gene file [galGal4_genes](https://github.com/lorrainea/CNEFinder/blob/master/Experiments/Files/galGal4_genes) for galGal4. Same as above but select **ggallus_gene_ensembl** as an ensembl dataset.
 
