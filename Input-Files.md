@@ -6,13 +6,13 @@ Certain input files are required to run _CNEFinder_. These include:
 
 **Repetitive regions must be annotated in the input FASTA files with either 'N' or lowercase letters.**
 
-3. Exon coordinates for reference genome (GTF/GFF File)
-4. Exon coordinates for query genome (GTF/GFF File)
+3. Exon coordinates for reference genome (see example file below)
+4. Exon coordinates for query genome (see example file below)
 
 **The following files are only required if CNEs are to be identified using gene coordinates instead of coordinates input by the user**
 
-5. Gene coordinates for reference genome (GTF/GFF File)
-6. Gene coordinates for query genome (GTF/GFF File)
+5. Gene coordinates for reference genome (see example file below)
+6. Gene coordinates for query genome (see example file below)
 
 ***
 
