@@ -27,7 +27,7 @@ require(TxDb.Hsapiens.UCSC.hg38.knownGene)
 exonsRanges <- exons(TxDb.Hsapiens.UCSC.hg38.knownGene)
 ```
 
-4. Create exon file [galGal4_exons](https://github.com/lorrainea/CNEFinder/blob/master/Experiments/Files/galGal4_exons) for galGal4. Exonic coordinates for galGal4 can be retrieved using biomaRt, Bioconductor R package:
+4. **Please note that exon files must be in TSV format.** Create exon file [galGal4_exons](https://github.com/lorrainea/CNEFinder/blob/master/Experiments/Files/galGal4_exons) for galGal4. Exonic coordinates for galGal4 can be retrieved using biomaRt, Bioconductor R package:
 
 ```
 require(biomaRt)
